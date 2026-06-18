@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>trámitesenlinea | Gestoría Pro</title>
+    <style>
+        body { font-family: sans-serif; background: #f4f4f4; color: #333; margin: 0; padding: 15px; }
+        .container { max-width: 450px; margin: auto; }
+        .card { background: #fff; border-radius: 12px; padding: 15px; margin-bottom: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+        .btn { padding: 12px; border-radius: 8px; text-align: center; font-weight: bold; font-size: 0.8rem; text-decoration: none; color: #333; border: 1px solid #ddd; background: #fff; display: block; }
+        /* Bordes de color por categoría */
+        .actas { border-left: 6px solid #e74c3c; } .fiscales { border-left: 6px solid #000; }
+        .salud { border-left: 8px solid #8b4513; } .imss { border-left: 6px solid #bdc3c7; }
+        .vehicular { border-left: 6px solid #34495e; }
+        /* Barra de progreso */
+        .status-bar { height: 8px; background: #eee; border-radius: 4px; margin: 10px 0; overflow: hidden; }
+        .fill { height: 100%; background: #25d366; width: 100%; animation: load 6s infinite; }
+        @keyframes load { 0% { width: 0%; } 100% { width: 100%; } }
+        /* Acordeón */
+        .accordion { margin-top: 10px; border: 1px solid #ddd; border-radius: 8px; background: #fff; }
+        .header-acc { padding: 12px; cursor: pointer; font-size: 0.85rem; font-weight: bold; display: flex; justify-content: space-between; }
+        .content-acc { display: none; padding: 12px; font-size: 0.8rem; border-top: 1px solid #eee; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h2 style="text-align:center">trámitesenlinea</h2>
+    
+    <!-- Barra de progreso -->
+    <div class="card">
+        <div style="font-size: 0.85rem;">Estatus: <b>Pago recibido / Procesando PDF</b></div>
+        <div class="status-bar"><div class="fill"></div></div>
+    </div>
+
+    <!-- Instrucciones de Pago -->
+    <div class="card">
+        <p style="margin:0; font-size: 0.8rem;"><b>Transferencia:</b> <code>728969000117732383</code></p>
+        <p style="margin:5px 0 0; font-size: 0.8rem;"><b>OXXO:</b> <code>2242 1704 2107 6841</code></p>
+        <p style="margin:5px 0 0; font-size: 0.75rem; color: #555;"><i>Envía tu comprobante y folio al botón de servicio.</i></p>
+    </div>
+
+    <h3>📋 Servicios</h3>
+    <div class="grid">
+        <a href="https://wa.me/524424683442?text=Solicito%20ACTA" target="_blank" class="btn actas">📄 Actas</a>
+        <a href="https://wa.me/524424683442?text=Solicito%20RFC" target="_blank" class="btn fiscales">📊 RFC</a>
+        <a href="https://wa.me/524424683442?text=Solicito%20CSF" target="_blank" class="btn fiscales">📊 CSF</a>
+        <a href="https://wa.me/524424683442?text=Solicito%20CEDULA" target="_blank" class="btn fiscales">📊 Cédula</a>
+        <a href="https://wa.me/524424683442?text=Solicito%20CERT.MEDICO" target="_blank" class="btn salud">🏥 Cert. Médico</a>
+        <a href="https://wa.me/524424683442?text=Solicito%20IMSS" target="_blank" class="btn salud">🏥 IMSS/Similar</a>
+        <a href="https://wa.me/524424683442?text=Solicito%20INCAPACIDAD" target="_blank" class="btn salud">🏥 Incapacidad</a>
+        <a href="https://wa.me/524424683442?text=Solicito%20ANTECEDENTES" target="_blank" class="btn salud">🏥 Antecedentes</a>
+        <a href="https://wa.me/524424683442?text=Solicito%20SEMANAS" target="_blank" class="btn imss">🏠 Semanas</a>
+        <a href="https://wa.me/524424683442?text=Solicito%20NSS" target="_blank" class="btn imss">🏠 NSS</a>
+        <a href="https://wa.me/524424683442?text=Solicito%20TENENCIA" target="_blank" class="btn vehicular">🚗 Tenencia</a>
+        <a href="https://wa.me/524424683442?text=Solicito%20REPUVE" target="_blank" class="btn vehicular">🚗 Repuve</a>
+        <a href="https://wa.me/524424683442?text=Solicito%20CURP" target="_blank" class="btn vehicular">🚗 CURP</a>
+    </div>
+
+    <div class="accordion">
+        <div class="header-acc" onclick="this.nextElementSibling.style.display=(this.nextElementSibling.style.display=='block'?'none':'block')">¿Tiempos de entrega? ▼</div>
+        <div class="content-acc">Aprox. 15 minutos tras confirmar pago.</div>
+    </div>
+</div>
+<script>function toggle(el) { el.nextElementSibling.style.display = (el.nextElementSibling.style.display=='block'?'none':'block'); }</script>
+</body>
+</html>
